@@ -1,7 +1,7 @@
-# TOAOPTICS Public Downloads
+# NIRFI Camera Viewer Releases
 
-This repository is used to distribute public release files for TOAOPTICS applications.
+This repository is used only for distributing public installer files.
 
-## NIRFI Camera Viewer
+Please download the application from the release asset named `NIRFI-...-arm64.dmg`.
 
-Download the latest version from the Releases page.
+The automatically generated "Source code" archives are not used for application distribution.
